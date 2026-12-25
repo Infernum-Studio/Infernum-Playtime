@@ -1,0 +1,14 @@
+.gradle/
+build/
+bin/
+out/
+run/
+*.log
+hs_err_pid*
+
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
