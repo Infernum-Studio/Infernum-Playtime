@@ -1,9 +1,10 @@
 # Infernum Playtime
 
-[![License](https://img.shields.io/github/license/Infernum-Studio/Infernum-Playtime)](LICENSE)
+[![License](https://img.shields.io/github/license/Infernum-Studio/Infernum-Playtime?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](LICENSE)
+[![Build](https://img.shields.io/github/actions/workflow/status/Infernum-Studio/Infernum-Playtime/ci.yml?branch=main&style=for-the-badge&logo=github)](https://github.com/Infernum-Studio/Infernum-Playtime/actions/workflows/ci.yml)
 
 Mod que cuenta el tiempo que pasa cada jugador en el servidor.
-Usado en los eventos de Infernum. Nuestro [launcher](https://github.com/Infernum-Studio/Infernum-Launcher) muestra el tiempo jugado y en Discord sale si estás en el menú o en el servidor.
+Usado en los eventos de Infernum Studio. Nuestro [launcher](https://github.com/Infernum-Studio/Infernum-Launcher) muestra el tiempo jugado y en Discord sale si estás en el menú o en el servidor.
 
 Puedes adaptar este mod para que funcione con tu propio sistema.
 
